@@ -9,5 +9,5 @@ export const navRoutes: AppRoute[] = [
   { label: "Compare", href: "/compare" },
   { label: "Recommend", href: "/recommend" },
   { label: "Assistant", href: "/assistant" },
-  { label: "Admin", href: "/admin/products" },
+  { label: "Admin", href: "/admin" },
 ];

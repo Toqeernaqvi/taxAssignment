@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { POST as postAdminLogin } from "@/app/api/admin/login/route";
 import { POST as postAssistant } from "@/app/api/assistant/route";
 import { GET as getProducts } from "@/app/api/products/route";
 import { POST as postRecommend } from "@/app/api/recommend/route";
@@ -28,6 +29,25 @@ function rawJsonRequest(body: string): Request {
 }
 
 describe("API routes", () => {
+  it("sets an admin auth cookie for valid admin credentials", async () => {
+    const response = await postAdminLogin(
+      jsonRequest({ email: "admin@gmail.com", password: "admin123" }),
+    );
+
+    expect(response.status).toBe(200);
+    expect(response.headers.get("set-cookie")).toContain("taxwise_admin_auth=authenticated");
+  });
+
+  it("returns 401 for invalid admin credentials", async () => {
+    const response = await postAdminLogin(
+      jsonRequest({ email: "admin@gmail.com", password: "wrong-password" }),
+    );
+    const payload = await response.json();
+
+    expect(response.status).toBe(401);
+    expect(payload.error).toBe("Invalid admin credentials.");
+  });
+
   it("returns products", async () => {
     const response = await getProducts();
     const payload = await response.json();

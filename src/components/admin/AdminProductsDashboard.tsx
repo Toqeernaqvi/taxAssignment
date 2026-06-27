@@ -1,6 +1,7 @@
 import { AdminConfigHealthPanel } from "@/components/admin/AdminConfigHealthPanel";
 import { AdminConfigNotice } from "@/components/admin/AdminConfigNotice";
 import { AdminFeatureMatrix } from "@/components/admin/AdminFeatureMatrix";
+import { AdminLogoutButton } from "@/components/admin/AdminLogoutButton";
 import { AdminProductConfigCard } from "@/components/admin/AdminProductConfigCard";
 import { AdminProductConfigTable } from "@/components/admin/AdminProductConfigTable";
 import { AdminProductJsonPreview } from "@/components/admin/AdminProductJsonPreview";
@@ -30,6 +31,7 @@ export function AdminProductsDashboard() {
             View Products
           </Button>
           <Button href="/compare">Compare Products</Button>
+          <AdminLogoutButton />
         </div>
       </div>
 
