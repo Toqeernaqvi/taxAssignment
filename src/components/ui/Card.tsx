@@ -22,7 +22,7 @@ export function Card({
     <div
       className={cn(
         "rounded-lg border border-slate-200 bg-white p-6 shadow-sm",
-        hover && "transition hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-soft",
+        hover && "transition hover:-translate-y-1 hover:border-brand-700 hover:shadow-crisp",
         className,
       )}
     >

@@ -3,9 +3,9 @@ import { Container } from "@/components/ui/Container";
 
 export function FinalCtaSection() {
   return (
-    <section className="bg-white py-16 sm:py-20">
+    <section className="bg-paper-50 py-16 sm:py-20">
       <Container>
-        <div className="rounded-lg border border-brand-800 bg-brand-900 p-8 text-white shadow-soft sm:p-10">
+        <div className="rounded-lg border-2 border-brand-900 bg-brand-900 p-8 text-white shadow-crisp sm:p-10">
           <div className="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
             <div className="max-w-2xl">
               <h2 className="text-3xl font-bold tracking-tight">Ready to find the best-fit product?</h2>
@@ -21,7 +21,7 @@ export function FinalCtaSection() {
               <Button
                 href="/compare"
                 size="lg"
-                className="border border-white/20 bg-white/10 text-white hover:bg-white/15 focus-visible:ring-white"
+                className="border-white bg-accent-500 text-white hover:bg-accent-600 focus-visible:ring-white"
               >
                 Compare Products
               </Button>

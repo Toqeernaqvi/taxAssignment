@@ -43,10 +43,10 @@ export function AdminLoginForm() {
   }
 
   return (
-    <Card className="mx-auto max-w-md">
+    <Card className="mx-auto max-w-md border-2 border-brand-900 shadow-crisp">
       <div className="mb-6">
-        <p className="text-sm font-semibold uppercase tracking-wide text-brand-700">Admin</p>
-        <h1 className="mt-2 text-3xl font-semibold tracking-tight text-slate-950">Sign in</h1>
+        <p className="text-sm font-semibold uppercase tracking-wide text-accent-600">Admin</p>
+        <h1 className="mt-2 text-3xl font-black tracking-tight text-brand-900">Sign in</h1>
         <p className="mt-2 text-sm leading-6 text-slate-600">
           Enter the admin credentials to view the product configuration dashboard.
         </p>
@@ -63,7 +63,7 @@ export function AdminLoginForm() {
             value={email}
             onChange={(event) => setEmail(event.target.value)}
             autoComplete="email"
-            className="mt-2 h-11 w-full rounded-md border border-slate-200 px-3 text-sm text-slate-950 outline-none transition focus:border-brand-700 focus:ring-2 focus:ring-brand-100"
+            className="mt-2 h-11 w-full rounded-md border border-brand-900 bg-paper-50 px-3 text-sm text-slate-950 outline-none transition focus:border-brand-700 focus:ring-2 focus:ring-brand-100"
             required
           />
         </div>
@@ -78,7 +78,7 @@ export function AdminLoginForm() {
             value={password}
             onChange={(event) => setPassword(event.target.value)}
             autoComplete="current-password"
-            className="mt-2 h-11 w-full rounded-md border border-slate-200 px-3 text-sm text-slate-950 outline-none transition focus:border-brand-700 focus:ring-2 focus:ring-brand-100"
+            className="mt-2 h-11 w-full rounded-md border border-brand-900 bg-paper-50 px-3 text-sm text-slate-950 outline-none transition focus:border-brand-700 focus:ring-2 focus:ring-brand-100"
             required
           />
         </div>

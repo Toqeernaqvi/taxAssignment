@@ -5,7 +5,7 @@ import { landingFaqItems } from "@/lib/constants";
 
 export function FaqSection() {
   return (
-    <section className="border-t border-slate-200 bg-slate-50 py-16 sm:py-20">
+    <section className="border-t-2 border-brand-900 bg-white py-16 sm:py-20">
       <Container>
         <SectionHeader
           eyebrow="FAQ"

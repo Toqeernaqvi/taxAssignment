@@ -34,7 +34,7 @@ export default function ProductsPage() {
 
       <ProductCatalog />
 
-      <Card className="mt-10 border-brand-100 bg-brand-50">
+      <Card className="mt-10 border-2 border-brand-900 bg-brand-50 shadow-crisp">
         <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
           <div>
             <p className="text-lg font-semibold text-slate-950">Need help choosing?</p>

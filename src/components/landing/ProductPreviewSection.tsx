@@ -27,7 +27,7 @@ export function ProductPreviewSection() {
   const featuredProducts = featuredProductIds.map(getProductById).filter(isProduct);
 
   return (
-    <section className="border-y border-slate-200 bg-slate-50 py-16 sm:py-20">
+    <section className="border-y-2 border-brand-900 bg-white py-16 sm:py-20">
       <Container>
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeader
@@ -57,7 +57,7 @@ export function ProductPreviewSection() {
               <ul className="mt-5 space-y-2 text-sm text-slate-700">
                 {product.highlights.slice(0, 3).map((highlight) => (
                   <li key={highlight} className="flex gap-2">
-                    <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 rounded-full bg-emerald-500" />
+                    <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 rounded-full bg-accent-500" />
                     <span>{highlight}</span>
                   </li>
                 ))}

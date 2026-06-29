@@ -12,10 +12,10 @@ export function Header() {
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/90 backdrop-blur">
+    <header className="sticky top-0 z-50 border-b-2 border-brand-900 bg-paper-50/95 backdrop-blur">
       <Container className="flex min-h-16 flex-col gap-3 py-3 md:flex-row md:items-center md:justify-between md:gap-6">
         <Link href="/" className="flex items-center gap-3 font-semibold text-slate-950">
-          <span className="flex h-9 w-9 items-center justify-center rounded-md bg-brand-700 text-sm font-bold text-white shadow-sm">
+          <span className="flex h-9 w-9 items-center justify-center rounded-md border border-brand-900 bg-accent-500 text-sm font-bold text-white shadow-crisp">
             TW
           </span>
           <span>{appName}</span>
@@ -32,8 +32,8 @@ export function Header() {
                   key={route.href}
                   href={route.href}
                   className={cn(
-                    "rounded-md px-3 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-950",
-                    isActive && "bg-slate-100 text-slate-950",
+                    "rounded-md px-3 py-2 text-sm font-medium text-slate-600 transition hover:bg-brand-50 hover:text-brand-900",
+                    isActive && "bg-brand-900 text-white hover:bg-brand-900 hover:text-white",
                   )}
                 >
                   {route.label}

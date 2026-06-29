@@ -16,11 +16,11 @@ type ButtonProps = {
 
 const variants: Record<ButtonVariant, string> = {
   primary:
-    "bg-brand-700 text-white shadow-sm hover:bg-brand-800 focus-visible:ring-brand-700",
+    "border border-brand-900 bg-brand-600 text-white shadow-crisp hover:-translate-y-0.5 hover:bg-brand-700 focus-visible:ring-brand-700",
   secondary:
-    "border border-slate-200 bg-white text-slate-900 hover:border-slate-300 hover:bg-slate-50 focus-visible:ring-brand-700",
+    "border border-brand-900 bg-white text-brand-900 shadow-[4px_4px_0_0_rgba(2,44,34,0.10)] hover:-translate-y-0.5 hover:bg-brand-50 focus-visible:ring-brand-700",
   ghost:
-    "text-slate-700 hover:bg-slate-100 hover:text-slate-950 focus-visible:ring-brand-700",
+    "text-slate-700 hover:bg-brand-50 hover:text-brand-900 focus-visible:ring-brand-700",
 };
 
 const sizes: Record<ButtonSize, string> = {

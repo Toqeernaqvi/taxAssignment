@@ -26,7 +26,7 @@ const valueProps = [
 
 export function ValuePropsSection() {
   return (
-    <section className="bg-white py-16 sm:py-20">
+    <section className="bg-paper-50 py-16 sm:py-20">
       <Container>
         <SectionHeader
           eyebrow="Why TaxWise AI"
